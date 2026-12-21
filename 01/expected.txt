@@ -1,0 +1,21 @@
+catalogue-71          142 points   467180 tested    0 collinear
+catalogue-72          144 points   487344 tested    0 collinear
+catalogue-73          146 points   508080 tested    0 collinear
+catalogue-74          148 points   529396 tested    0 collinear
+embedded              148 points   529396 tested    0 collinear
+Empty sites 5477 minimum new triples 2 at [(40, 74), (74, 33)]
+add-corner            149 points   540274 tested    6 collinear
+catalogue-76          152 points   573800 tested    0 collinear
+catalogue-78          156 points   620620 tested    0 collinear
+catalogue-80          160 points   669920 tested    0 collinear
+eight                 150 points   551300 tested   90 collinear
+base                  144 points   487344 tested    4 collinear
+clean142              142 points   467180 tested    0 collinear
+raw                   148 points   529396 tested    8 collinear
+relaxed               150 points   551300 tested   12 collinear
+clean144              144 points   487344 tested    0 collinear
+Deleted points [(3, 59), (15, 3), (59, 71), (71, 15)]
+Intersection of 142 and 144: 0
+Projection total 281200 | 63 pairs 282575 | 64 pairs 279350 | corner adds >= 1995
+Directions 1728
+OK. These checks do not settle whether 150 points fit.
