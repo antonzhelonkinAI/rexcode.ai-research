@@ -19,16 +19,16 @@ function panel(box){
  else if(rem){pts=sets.raw.filter(a=>!removed.has(String(a)));count=pts.length;t=sets.triples.filter(v=>v.every(a=>!removed.has(String(a))))}
  else{t=trio(p);count+=Number(!!p);highlight=p}
  c.clearRect(0,0,1536,1536);
- c.font='43px monospace';c.textAlign='center';c.fillStyle='#c2d5ff';
- for(let j=0;j<size;j++){let col=j%10===0?'#7998ea69':'#96baff2c';stroke([0,j],[size-1,j],1.65,col);stroke([j,0],[j,size-1],1.65,col);
+ c.font='43px monospace';c.textAlign='center';c.fillStyle='#acc2d2';
+ for(let j=0;j<size;j++){let col=j%10===0?'#86abc54b':'#86abc520';stroke([0,j],[size-1,j],1.65,col);stroke([j,0],[j,size-1],1.65,col);
  if(j%20===0||j===size-1){c.fillText(j,at(j),46);c.fillText(j,30,at(j)+13)}}
  if(crop&&mode){c.fillStyle='#f68c5340';c.fillRect(at(0),at(74.5),area,at(79)-at(74.5));if(mode===2)c.fillRect(at(74.5),at(0),at(79)-at(74.5),at(74.5)-start);sets.green.filter(a=>!pts.includes(a)).forEach(a=>dot(a,8,'#feae81',true))}
- if(!rem&&!crop){stroke([0,74],[74,74],17,'#a0daff44');stroke([74,0],[74,74],17,'#a0daff44')}
- for(let a of t){let v=[...a].sort(sorted);stroke(v[0],v[2],12,'#fc673525');stroke(v[0],v[2],5.8,'#ff985c')}
- pts.forEach(a=>dot(a,hero?9.6:9,'#f3fafc'));
- for(let a of t.flat())dot(a,11,'#ffb47b');
- if(highlight){dot(p,40,'#ff96572e');dot(p,24,'#ff9e66',true);dot(p,13,'#fff3dc')}
- if(rem)sets.answer.forEach((a,i)=>{let gone=removed.has(String(a));dot(a,19,gone?'#74f6c9':'#ffd1a1',true);let x=at(a[0])+(a[0]>65?-41:41),y=at(a[1])+(a[1]>65?-45:45);c.fillStyle=gone?'#91ecca':'#ffbd85';c.beginPath();c.arc(x,y,34,0,2*Math.PI);c.fill();c.font='bold 44px Arial';c.fillStyle='#0d2149';c.fillText('ABCD'[i],x,y+15)});
+ if(!rem&&!crop){stroke([0,74],[74,74],17,'#9fd5df42');stroke([74,0],[74,74],17,'#9fd5df42')}
+ for(let a of t){let v=[...a].sort(sorted);stroke(v[0],v[2],12,'#fc8e2e15');stroke(v[0],v[2],5.6,'#f6a356')}
+ pts.forEach(a=>dot(a,hero?9.6:9,'#ecf4f9'));
+ for(let a of t.flat())dot(a,11,'#ffc17d');
+ if(highlight){dot(p,40,'#ffb15c30');dot(p,24,'#ffa556',true);dot(p,13,'#fff3dc')}
+ if(rem)sets.answer.forEach((a,i)=>{let gone=removed.has(String(a));dot(a,19,gone?'#74f6c9':'#ffd1a1',true);let x=at(a[0])+(a[0]>65?-41:41),y=at(a[1])+(a[1]>65?-45:45);c.fillStyle=gone?'#91ecca':'#ffbd85';c.beginPath();c.arc(x,y,34,0,2*Math.PI);c.fill();c.font='bold 44px Arial';c.fillStyle='#081425';c.fillText('ABCD'[i],x,y+15)});
  if(focus)dot(focus,18,'#adddcc',true);
  buttons.forEach((b,j)=>{if(rem&&j===4)return;b.setAttribute('aria-pressed',rem?removed.has(String(sets.answer[j])):mode===j)});
  out.textContent=hero?L(t.length+' triples','Троек: '+t.length,t.length+' 组共线'):L(count+' points', 'Точек: '+count,count+' 个点')+(crop?'':L(' · '+t.length+' triples',' · троек: '+t.length,' · '+t.length+' 组共线'));
