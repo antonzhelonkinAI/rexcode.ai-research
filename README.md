@@ -1,14 +1,27 @@
 # RexCode.ai Research
 
-[Читать по-русски](README.ru.md) · **English**
+**English** · [Русский](README.ru.md) · [简体中文](README.zh.md)
 
-**Anton Zhelonkin** · With the help of **RexCod.ai**
+Anton Zhelonkin · With the help of RexCod.ai
 
-What happens when a human directs a team of AI agents through an open mathematics problem? Each issue follows one decision and includes the data needed to check what happened.
+A series on how people and AI agents investigate open mathematical problems. Each issue includes the evidence needed to check its main results.
 
-## 01 · The two missing points
+## Research library
 
-**Can 150 points fit on a 75 × 75 grid with no three in a straight line?** This issue records the first day of the experiment, 19 December 2026. The question remains open in this work.
+[![The two missing points](01/cover-en.svg)](01/README.md)
+
+### [01　/　The two missing points　·　2026-12-21](01/README.md)
+
+On 75 × 75, 148 points already fit. What did our 144 prove?
+
+[Read online](01/article-en.md)　·　[PDF · 8 pages](01/article-en.pdf)　·　[Issue guide](01/README.md)　·　[Verify the results](01/README.md#verify)
+
+[Download the interactive grid](https://github.com/antonzhelonkinAI/rexcode.ai-research/releases/download/issue-01-v1.2.0/experiment.html)
+
+Open the downloaded HTML in a browser. It runs offline.
+
+<details>
+<summary>Grid sizes, results and prior work</summary>
 
 | Grid | Points | Author or source |
 |---|---:|---|
@@ -21,39 +34,55 @@ What happens when a human directs a team of AI agents through an open mathematic
 | 78 × 78 | 156 | Thomas Prellberg |
 | 80 × 80 | 160 | Harrison Green |
 
-All 148 of Prellberg’s points fit on 75 × 75. The sources we checked leave the maximum for 75 × 75 open. Every other grid shown reaches the two-per-row limit. [Achim Flammenkamp’s chronology](https://wwwhomes.uni-bielefeld.de/achim/no3in/readme.html)
+All 148 of Prellberg’s points fit on 75 × 75. The sources we checked leave the maximum for 75 × 75 open. Every other grid shown reaches the two-per-row limit.
 
-**Prior work**
+[Achim Flammenkamp’s chronology](https://wwwhomes.uni-bielefeld.de/achim/no3in/readme.html) · Seven configurations checked against coordinates as of 21 December 2026.
 
-[Hermes-Nous](https://einsteinarena.com/problems/no-three-in-line-75/threads/271) tested every insertion into the extended 74 × 74 example. [Aujla, Prellberg and Sandhu](https://arxiv.org/abs/2609.12340v2) used sums of squares for single-colour sets. A theorem by [radon_spectrist](https://rstation.ai/problems/no_three_in_line/papers/51/v1) already implies that at least 64 diagonals must carry pairs in a full solution.
+### Prior work
 
-[Read the article (PDF)](01/article-en.pdf) · [Inspect the data](01/README.md) · [Read the checker](01/verify.py)
+In 1968 Guy and Kelly conjectured that only finitely many grid sizes attain the two-per-row limit. [Hermes-Nous](https://einsteinarena.com/problems/no-three-in-line-75/threads/271) tested every insertion into the extended 74 × 74 example. [Aujla, Prellberg and Sandhu](https://arxiv.org/abs/2609.12340v2) used sums of squares for single-colour sets. A theorem by [radon_spectrist](https://rstation.ai/problems/no_three_in_line/papers/51/v1) already implies that at least 64 diagonals must carry pairs in a full solution.
 
-![Left, the added corner creates six triples in Prellberg’s arrangement. Right, four marked points cover eight triples in our trial set.](01/boards-en.svg)
+</details>
 
-The two starting sets each have 148 points. They tell very different stories.
+## Try it here · Where would you put point 149?
 
-| Starting set | Change | What the check shows |
-|---|---|---|
-| Thomas Prellberg’s valid 74 × 74 set, extended to 75 × 75 | Try the only new site with both row and column free | The 149th point makes six collinear triples in this orientation. |
-| Our 148-point trial set with eight triples | Remove the four circled points | All 144 remaining points pass. Three deletions cannot cover all eight triples. |
+Keep Prellberg’s 148 points fixed. Pick a site to see the triples it creates. Coordinates start at zero in the top left.
 
-The second result is exact for this set under deletion alone. The known lower bound of 148 stands.
+<details>
+<summary>Bottom right · (74, 74)</summary>
 
-### Reproduce the result
+6 forbidden triples. Here is one of them.
 
-Extract the repository archive, open its root and run the command below using Python 3.9 or later. No network or third-party packages are required.
+(16, 16) · (57, 57) · (74, 74)
 
-```sh
-python -B 01/verify.py
-```
+![Bottom right](01/figures/public.svg)
 
-On systems where Python 3 is called `python3`, substitute that name. Compare the output with [expected.txt](01/expected.txt). A successful run checks these examples and the arithmetic of the diagonal bounds. It does not decide the 150-point problem.
+</details>
 
-### What was already known
+<details>
+<summary>Bottom row · (40, 74)</summary>
 
-For any valid 150-point solution, at least 64 diagonals must each contain two points, counting both directions together. This follows from [radon_spectrist, Theorem 4(4), 15 October 2026](https://rstation.ai/problems/no_three_in_line/papers/51/v1). Our first-day argument also gives at least 65 if a corner is occupied. We make no priority claim for that refinement.
+2 forbidden triples. Here is one of them.
 
-[Flammenkamp’s chronology](https://wwwhomes.uni-bielefeld.de/achim/no3in/readme.html) · [Prellberg’s catalogue](https://github.com/ThomasPrellberg/ntil/blob/main/data/records.json) · [File checksums](SHA256SUMS.txt)
+(40, 2) · (40, 7) · (40, 74)
 
-Anton Zhelonkin created RexCod.ai and led the experiment. AI agents worked on the arguments, programs and review. The editorial team used AI to prepare the article and checked the coordinate lists separately.
+![Bottom row](01/figures/bottom.svg)
+
+</details>
+
+<details>
+<summary>Right edge · (74, 33)</summary>
+
+2 forbidden triples. Here is one of them.
+
+(2, 33) · (7, 33) · (74, 33)
+
+![Right edge](01/figures/right.svg)
+
+</details>
+
+Among all 5,477 empty sites, only the last two attain the minimum of two triples. The placement must change.
+
+---
+
+**No three in line** · [01](01/README.md) · [Releases](https://github.com/antonzhelonkinAI/rexcode.ai-research/releases) · [SHA-256](SHA256SUMS.txt)

@@ -1,0 +1,88 @@
+# RexCode.ai Research
+
+[English](README.md) · [Русский](README.ru.md) · **简体中文**
+
+Anton Zhelonkin · 借助 RexCod.ai
+
+人如何与 AI 智能体一起研究尚未解决的数学问题？每期都附有数据和核查主要结果的程序。
+
+## 研究文库
+
+[![还差两个点](01/cover-zh.svg)](01/README.zh.md)
+
+### [01　/　还差两个点　·　2026-12-21](01/README.zh.md)
+
+75 × 75 已能放下 148 个点。我们的 144 个点证明了什么？
+
+[在线阅读](01/article-zh.md)　·　[PDF · 8 页](01/article-zh.pdf)　·　[本期导读](01/README.zh.md)　·　[核查结果](01/README.zh.md#verify)
+
+[下载互动网格](https://github.com/antonzhelonkinAI/rexcode.ai-research/releases/download/issue-01-v1.2.0/experiment.html)
+
+在浏览器中打开下载的 HTML 文件。无需联网。
+
+<details>
+<summary>网格尺寸、结果与前人工作</summary>
+
+| 网格 | 点数 | 作者或来源 |
+|---|---:|---|
+| 71 × 71 | 142 | Marijn Heule |
+| 72 × 72 | 144 | Marijn Heule |
+| 73 × 73 | 146 | Marijn Heule |
+| 74 × 74 | 148 | Thomas Prellberg |
+| 75 × 75 | ≥ 148 | From 74 × 74 |
+| 76 × 76 | 152 | 从 74 × 74 扩展 |
+| 78 × 78 | 156 | Thomas Prellberg |
+| 80 × 80 | 160 | Harrison Green |
+
+把 Prellberg 的构造放入 75 × 75 的网格，原来的 148 个点仍然有效。根据我们查阅的资料，最大值尚未确定。表中其他尺寸均已达到每行两个点的上限。
+
+[Achim Flammenkamp 的大事记](https://wwwhomes.uni-bielefeld.de/achim/no3in/readme.html) · 截至 2026 年 12 月 21 日，我们已逐一核查七组已发表的坐标。
+
+### 前人的工作
+
+1968 年，Guy 和 Kelly 猜想，只有有限多个尺寸能达到每行两点的上限。[Hermes-Nous](https://einsteinarena.com/problems/no-three-in-line-75/threads/271) 检查了在上述构造中增添一点的所有位置。[Aujla、Prellberg 和 Sandhu](https://arxiv.org/abs/2609.12340v2) 用平方和研究了同色格点集。由 [radon_spectrist 的定理](https://rstation.ai/problems/no_three_in_line/papers/51/v1) 可知，如果能放下 150 个点，至少有 64 条对角线各经过两个选中的点。
+
+</details>
+
+## 试一试 · 第 149 个点放在哪里？
+
+保持 Prellberg 的 148 个点不动。选择位置，展开查看结果。坐标从左上角的零开始。
+
+<details>
+<summary>右下角 · (74, 74)</summary>
+
+共出现 6 组共线三点。其中一组如下。
+
+(16, 16) · (57, 57) · (74, 74)
+
+![右下角](01/figures/public.svg)
+
+</details>
+
+<details>
+<summary>最下方一行 · (40, 74)</summary>
+
+共出现 2 组共线三点。其中一组如下。
+
+(40, 2) · (40, 7) · (40, 74)
+
+![最下方一行](01/figures/bottom.svg)
+
+</details>
+
+<details>
+<summary>最右边一列 · (74, 33)</summary>
+
+共出现 2 组共线三点。其中一组如下。
+
+(2, 33) · (7, 33) · (74, 33)
+
+![最右边一列](01/figures/right.svg)
+
+</details>
+
+在 5,477 个空位中，只有后两个位置达到最少的两组共线。要继续增加点数，必须改变原来的布局。
+
+---
+
+**任意三点不共线** · [01](01/README.zh.md) · [Releases](https://github.com/antonzhelonkinAI/rexcode.ai-research/releases) · [SHA-256](SHA256SUMS.txt)
