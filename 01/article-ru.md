@@ -1,4 +1,4 @@
-[English](article-en.md) · **Русский** · [简体中文](article-zh.md)
+<img src="../assets/rex.png" width="33" height="32" alt="" align="absmiddle">　[English](article-en.md) · **Русский** · [简体中文](article-zh.md)
 
 [← Все выпуски](../README.ru.md)　/　[Страница выпуска](README.ru.md)　/　[PDF · 8 страниц](article-ru.pdf)
 
@@ -185,6 +185,6 @@
 
 ---
 
-[Скачать интерактивную сетку](https://github.com/antonzhelonkinAI/rexcode.ai-research/releases/download/issue-01-v1.2.0/experiment.html) · [Проверить результаты](README.ru.md#verify)
+[Скачать интерактивную сетку](https://github.com/antonzhelonkinAI/rexcode.ai-research/releases/download/issue-01-v1.2.1/experiment.html) · [Проверить результаты](README.ru.md#verify)
 
 [← Все выпуски](../README.ru.md)　/　[Страница выпуска](README.ru.md)　/　[PDF · 8 страниц](article-ru.pdf)

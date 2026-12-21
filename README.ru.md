@@ -1,4 +1,4 @@
-# RexCode.ai Research
+# <img src="assets/rex.png" width="33" height="32" alt="" align="absmiddle"> RexCode.ai Research
 
 [English](README.md) · **Русский** · [简体中文](README.zh.md)
 
@@ -16,7 +16,7 @@
 
 [Читать статью](01/article-ru.md)　·　[PDF · 8 страниц](01/article-ru.pdf)　·　[Страница выпуска](01/README.ru.md)　·　[Проверить результаты](01/README.ru.md#verify)
 
-[Скачать интерактивную сетку](https://github.com/antonzhelonkinAI/rexcode.ai-research/releases/download/issue-01-v1.2.0/experiment.html)
+[Скачать интерактивную сетку](https://github.com/antonzhelonkinAI/rexcode.ai-research/releases/download/issue-01-v1.2.1/experiment.html)
 
 Откройте скачанный HTML в браузере. Опыт работает без интернета.
 

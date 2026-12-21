@@ -1,4 +1,4 @@
-[English](README.md) · **Русский** · [简体中文](README.zh.md)
+<img src="../assets/rex.png" width="33" height="32" alt="" align="absmiddle">　[English](README.md) · **Русский** · [简体中文](README.zh.md)
 
 [← Все выпуски](../README.ru.md)
 
@@ -10,7 +10,7 @@
 
 На сетке 75 × 75 уже помещаются 148 точек. Что доказывают наши 144?
 
-[Скачать интерактивную сетку](https://github.com/antonzhelonkinAI/rexcode.ai-research/releases/download/issue-01-v1.2.0/experiment.html)
+[Скачать интерактивную сетку](https://github.com/antonzhelonkinAI/rexcode.ai-research/releases/download/issue-01-v1.2.1/experiment.html)
 
 Откройте скачанный HTML в браузере. Опыт работает без интернета.
 
@@ -86,6 +86,6 @@ python -B 01/verify.py
 Программа перебирает неупорядоченные тройки и сравнивает целые произведения. Для тройки A, B, C равенство (Bx − Ax)(Cy − Ay) = (By − Ay)(Cx − Ax) означает, что все три лежат на одной прямой. На прямой из четырёх точек это даёт четыре тройки. Скрипт сверяет арифметику доказательства про 64 и 65 диагоналей. Само доказательство приведено в статье. Поисковые программы, другие этапы и журналы в пакет не входят.
 
 
-[Release · 01 v1.2.0](https://github.com/antonzhelonkinAI/rexcode.ai-research/releases/tag/issue-01-v1.2.0) · [← Все выпуски](../README.ru.md)
+[Release · 01 v1.2.1](https://github.com/antonzhelonkinAI/rexcode.ai-research/releases/tag/issue-01-v1.2.1) · [← Все выпуски](../README.ru.md)
 
 Исходные координаты взяты из [каталога Томаса Преллберга](https://github.com/ThomasPrellberg/ntil/blob/main/data/records.json). Шесть наборов эксперимента сохранены 19 декабря 2026 года. Антон Желонкин создал RexCod.ai и руководил работой. Редакция использовала ИИ при подготовке текста и программы проверки.

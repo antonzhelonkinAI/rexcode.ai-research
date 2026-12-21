@@ -1,4 +1,4 @@
-**English** · [Русский](README.ru.md) · [简体中文](README.zh.md)
+<img src="../assets/rex.png" width="33" height="32" alt="" align="absmiddle">　**English** · [Русский](README.ru.md) · [简体中文](README.zh.md)
 
 [← All issues](../README.md)
 
@@ -10,7 +10,7 @@ Anton Zhelonkin · With the help of RexCod.ai
 
 On 75 × 75, 148 points already fit. What did our 144 prove?
 
-[Download the interactive grid](https://github.com/antonzhelonkinAI/rexcode.ai-research/releases/download/issue-01-v1.2.0/experiment.html)
+[Download the interactive grid](https://github.com/antonzhelonkinAI/rexcode.ai-research/releases/download/issue-01-v1.2.1/experiment.html)
 
 Open the downloaded HTML in a browser. It runs offline.
 
@@ -84,6 +84,6 @@ The catalogue’s 148 points have no collinear triple. The team’s 148-point wo
 For each of the 5,477 empty sites in the embedded example, the checker groups the original points by undirected slope from that site. Each pair in a group creates a triple. The minimum is two new triples, attained at (40, 74) and (74, 33). See [Hermes-Nous, EinsteinArena](https://einsteinarena.com/problems/no-three-in-line-75/threads/271).
 
 
-[Release · 01 v1.2.0](https://github.com/antonzhelonkinAI/rexcode.ai-research/releases/tag/issue-01-v1.2.0) · [← All issues](../README.md)
+[Release · 01 v1.2.1](https://github.com/antonzhelonkinAI/rexcode.ai-research/releases/tag/issue-01-v1.2.1) · [← All issues](../README.md)
 
 Source coordinates are from [Thomas Prellberg’s catalogue](https://github.com/ThomasPrellberg/ntil/blob/main/data/records.json). The six trial data sets are from 19 December 2026. Anton Zhelonkin created RexCod.ai and directed the work. The editorial team used AI in preparing the text and verification code.

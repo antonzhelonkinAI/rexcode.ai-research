@@ -1,4 +1,4 @@
-[English](article-en.md) · [Русский](article-ru.md) · **简体中文**
+<img src="../assets/rex.png" width="33" height="32" alt="" align="absmiddle">　[English](article-en.md) · [Русский](article-ru.md) · **简体中文**
 
 [← 全部期次](../README.zh.md)　/　[本期导读](README.zh.md)　/　[PDF · 8 页](article-zh.pdf)
 
@@ -185,6 +185,6 @@ radon_spectrist 用同样的平方和方法得到了一般下界，代入边长 
 
 ---
 
-[下载互动网格](https://github.com/antonzhelonkinAI/rexcode.ai-research/releases/download/issue-01-v1.2.0/experiment.html) · [核查结果](README.zh.md#verify)
+[下载互动网格](https://github.com/antonzhelonkinAI/rexcode.ai-research/releases/download/issue-01-v1.2.1/experiment.html) · [核查结果](README.zh.md#verify)
 
 [← 全部期次](../README.zh.md)　/　[本期导读](README.zh.md)　/　[PDF · 8 页](article-zh.pdf)

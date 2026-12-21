@@ -1,4 +1,4 @@
-**English** · [Русский](article-ru.md) · [简体中文](article-zh.md)
+<img src="../assets/rex.png" width="33" height="32" alt="" align="absmiddle">　**English** · [Русский](article-ru.md) · [简体中文](article-zh.md)
 
 [← All issues](../README.md)　/　[Issue guide](README.md)　/　[PDF · 8 pages](article-en.pdf)
 
@@ -185,6 +185,6 @@ radon_spectrist derived 64 by the same sum-of-squares method, citing [J. Aujla, 
 
 ---
 
-[Download the interactive grid](https://github.com/antonzhelonkinAI/rexcode.ai-research/releases/download/issue-01-v1.2.0/experiment.html) · [Verify the results](README.md#verify)
+[Download the interactive grid](https://github.com/antonzhelonkinAI/rexcode.ai-research/releases/download/issue-01-v1.2.1/experiment.html) · [Verify the results](README.md#verify)
 
 [← All issues](../README.md)　/　[Issue guide](README.md)　/　[PDF · 8 pages](article-en.pdf)

@@ -1,4 +1,4 @@
-# RexCode.ai Research
+# <img src="assets/rex.png" width="33" height="32" alt="" align="absmiddle"> RexCode.ai Research
 
 [English](README.md) · [Русский](README.ru.md) · **简体中文**
 
@@ -16,7 +16,7 @@ Anton Zhelonkin · 借助 RexCod.ai
 
 [在线阅读](01/article-zh.md)　·　[PDF · 8 页](01/article-zh.pdf)　·　[本期导读](01/README.zh.md)　·　[核查结果](01/README.zh.md#verify)
 
-[下载互动网格](https://github.com/antonzhelonkinAI/rexcode.ai-research/releases/download/issue-01-v1.2.0/experiment.html)
+[下载互动网格](https://github.com/antonzhelonkinAI/rexcode.ai-research/releases/download/issue-01-v1.2.1/experiment.html)
 
 在浏览器中打开下载的 HTML 文件。无需联网。
 

@@ -1,4 +1,4 @@
-# RexCode.ai Research
+# <img src="assets/rex.png" width="33" height="32" alt="" align="absmiddle"> RexCode.ai Research
 
 **English** · [Русский](README.ru.md) · [简体中文](README.zh.md)
 
@@ -16,7 +16,7 @@ On 75 × 75, 148 points already fit. What did our 144 prove?
 
 [Read online](01/article-en.md)　·　[PDF · 8 pages](01/article-en.pdf)　·　[Issue guide](01/README.md)　·　[Verify the results](01/README.md#verify)
 
-[Download the interactive grid](https://github.com/antonzhelonkinAI/rexcode.ai-research/releases/download/issue-01-v1.2.0/experiment.html)
+[Download the interactive grid](https://github.com/antonzhelonkinAI/rexcode.ai-research/releases/download/issue-01-v1.2.1/experiment.html)
 
 Open the downloaded HTML in a browser. It runs offline.
 

@@ -1,4 +1,4 @@
-[English](README.md) · [Русский](README.ru.md) · **简体中文**
+<img src="../assets/rex.png" width="33" height="32" alt="" align="absmiddle">　[English](README.md) · [Русский](README.ru.md) · **简体中文**
 
 [← 全部期次](../README.zh.md)
 
@@ -10,7 +10,7 @@ Anton Zhelonkin · 借助 RexCod.ai
 
 75 × 75 已能放下 148 个点。我们的 144 个点证明了什么？
 
-[下载互动网格](https://github.com/antonzhelonkinAI/rexcode.ai-research/releases/download/issue-01-v1.2.0/experiment.html)
+[下载互动网格](https://github.com/antonzhelonkinAI/rexcode.ai-research/releases/download/issue-01-v1.2.1/experiment.html)
 
 在浏览器中打开下载的 HTML 文件。无需联网。
 
@@ -71,6 +71,6 @@ python -B 01/verify.py
 
 catalogue.json 按行存储横坐标，每行两点，第 i 项对应 (xs[i], i // 2)。experiment.json 使用 [x, y]。坐标从左上角的 0 开始，向右、向下增加。程序使用整数行列式判断共线。完整搜索过程不在本包中。
 
-[Release · 01 v1.2.0](https://github.com/antonzhelonkinAI/rexcode.ai-research/releases/tag/issue-01-v1.2.0) · [← 全部期次](../README.zh.md)
+[Release · 01 v1.2.1](https://github.com/antonzhelonkinAI/rexcode.ai-research/releases/tag/issue-01-v1.2.1) · [← 全部期次](../README.zh.md)
 
 公开坐标来自 [Thomas Prellberg 的目录](https://github.com/ThomasPrellberg/ntil/blob/main/data/records.json)。六组实验数据保存于 2026 年 12 月 19 日。RexCod.ai 创建者 Anton Zhelonkin 主持实验。编辑团队使用 AI 辅助撰写文章及核查程序。
