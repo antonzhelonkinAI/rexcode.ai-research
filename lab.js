@@ -61,7 +61,7 @@ function panel(box){
  if(j>=0)select(j);else{error=L('Choose A, B, C or D.','Выберите A, B, C или D.','请选择 A、B、C 或 D。');draw()}});
  draw();
 }
-document.querySelectorAll('.panel').forEach(panel);
+document.querySelectorAll('.panel[data-kind]').forEach(panel);
 if($('#slide')){
 let squares=Array.from({length:298},(_,i)=>(Math.floor(i/2)-74)**2).sort((a,b)=>a-b);
 let sum=n=>squares.slice(0,n).reduce((a,b)=>a+b,0);
@@ -74,3 +74,62 @@ $('#slide').oninput=$('#forced').onchange=calc;calc();
 function track(){let sections=[...document.querySelectorAll('article section')],s=sections.filter(a=>a.getBoundingClientRect().top<160).pop()||sections[0];document.querySelectorAll('aside a').forEach(a=>a.classList.toggle('active',a.hash==='#'+s.id));$('#progress').style.width=(100*scrollY/Math.max(1,document.documentElement.scrollHeight-innerHeight))+'%'}
 addEventListener('scroll',track,{passive:true});track()
 }
+
+// Draw both boards in the same coordinate system, without dilating or shifting either.
+document.querySelectorAll('[data-overlay]').forEach(w=>{
+ const cv=w.querySelector('canvas'),c=cv.getContext('2d'),ms=w.querySelector('output');
+ const buttons=[...w.querySelectorAll('button')],A=sets.clean142,B=sets.clean144;
+ const ids=new Set(A.map(String)),hits=B.filter(p=>ids.has(String(p))).length;
+ const scale=x=>32+x*12;
+ function draw(n){
+  c.clearRect(0,0,952,952);
+  c.beginPath();c.strokeStyle='#acc9e533';c.lineWidth=1.2;
+  for(let i=0;i<=74;i++){let a=scale(i);c.moveTo(a,32);c.lineTo(a,920);c.moveTo(32,a);c.lineTo(920,a)}c.stroke();
+  [[A,'#b3f5fe'],[B,'#ffb765']].forEach(([ps,clr],j)=>{
+   if(n!==2&&n!==j)return;
+   c.fillStyle=c.strokeStyle=clr;c.lineWidth=2.7;
+   ps.forEach(([x,y])=>{c.beginPath();c.arc(scale(x),scale(y),j?5.3:4.7,0,2*Math.PI);if(j)c.stroke();else c.fill()})
+  });
+  buttons.forEach((b,i)=>b.setAttribute('aria-pressed',i===n));
+  ms.textContent=n===2?L('Shared sites · ','Общих точек · ','重合点数 · ')+hits:L('Points · ','Точек · ','点数 · ')+(n?B:A).length;
+ }
+ buttons.forEach((b,i)=>b.onclick=()=>draw(i));draw(2)
+});
+document.querySelectorAll('[data-join]').forEach(block=>{
+ const cut=block.querySelector('[data-cut]'), lines=block.querySelector('[data-lines]');
+ const label=block.querySelector('[data-updated]'), total=label.querySelector('.cap span');
+ const all=total.textContent, first=cut.textContent, end=lines.textContent;
+ let hidden=false, reduced=false;
+ function update(){
+  block.classList.toggle('cut',reduced);
+  block.classList.toggle('find',!(reduced||hidden));
+  cut.textContent=reduced?cut.dataset.other:first;
+  total.textContent=reduced?label.dataset.updated:all;
+  lines.disabled=reduced;
+  lines.textContent=hidden||reduced?lines.dataset.other:end;
+ }
+ cut.onclick=()=>{reduced=!reduced;update()};
+ lines.onclick=()=>{hidden=!hidden;update()};
+ update();
+});
+
+document.querySelectorAll('[data-direction]').forEach(el=>{
+ const state=el.querySelector('output'),detail=el.querySelector('small');
+ const canvas=el.querySelector('canvas'),c=canvas.getContext('2d'),buttons=[...el.querySelectorAll('button')];
+ const pt=(p)=>p.map(x=>32+x*12),zero=sets.eightBad[0], lines=sets.eightBad;
+ function show(i){
+  c.clearRect(0,0,952,952);
+  c.beginPath();c.strokeStyle='#acc9e530';c.lineWidth=1.3;
+  for(let j=0;j<=74;j++){const x=32+j*12;c.moveTo(x,32);c.lineTo(x,920);c.moveTo(32,x);c.lineTo(920,x)}c.stroke();
+  function mark(p,r,clr){c.beginPath();c.fillStyle=clr;c.arc(...pt(p),r,0,2*Math.PI);c.fill()}
+  function draw([a,b,d],w,clr){c.beginPath();c.strokeStyle=clr;c.lineWidth=w;c.moveTo(...pt(a));c.lineTo(...pt(d));c.stroke()}
+  if(i===2)lines.forEach(t=>draw(t,2.4,'#ffac66da'));
+  if(i===1)draw(zero,5,'#ffad5f');
+  sets.eight.forEach(p=>mark(p,5.25,'#f1fbff'));
+  if(i===1)zero.forEach(p=>{mark(p,18,'#ffb467');mark(p,9,'#141d30');mark(p,5,'#fff')});
+  state.textContent=[L('8 directions · 0 triples','8 направлений · 0 троек','8 种方向 · 0 组共线'),L('One missed triple','Одна из пропущенных троек','漏掉的一组三点'),L('All directions · ','Все направления · ','全部方向 · ')+lines.length][i];
+  detail.textContent=[L('Only the original eight directions are checked.','Проверяются только исходные восемь направлений.','只检查最初的八种方向。'),zero.map(p=>'('+p.join(', ')+')').join(' · '),L('The same 150 points, with every violation shown.','Те же 150 точек. Отмечены все нарушения.','相同的 150 个点，已标出全部违规。')][i];
+  buttons.forEach((b,j)=>b.setAttribute('aria-pressed',i===j))
+ }
+ buttons.forEach((b,j)=>b.onclick=()=>show(j));show(0)
+});
