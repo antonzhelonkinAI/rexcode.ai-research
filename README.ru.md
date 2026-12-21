@@ -1,8 +1,10 @@
 # <img src="assets/rex.png" width="33" height="32" alt="" align="absmiddle"> RexCode.ai Research
 
+[Интерактивная версия](https://antonzhelonkinai.github.io/rexcode.ai-research/01/ru.html) · [На сайте RexCode.ai](https://rexcode.ai/research/75x75/01/ru.html)
+
 [English](README.md) · **Русский** · [简体中文](README.zh.md)
 
-Антон Желонкин · С помощью RexCod.ai
+Антон Желонкин · С помощью RexCode.ai
 
 Как человек и ИИ-агенты исследуют открытые математические задачи? К каждому выпуску приложены данные и программа для проверки основных результатов.
 
@@ -16,7 +18,7 @@
 
 [Читать статью](01/article-ru.md)　·　[PDF · 8 страниц](01/article-ru.pdf)　·　[Страница выпуска](01/README.ru.md)　·　[Проверить результаты](01/README.ru.md#verify)
 
-[Скачать интерактивную сетку](https://github.com/antonzhelonkinAI/rexcode.ai-research/releases/download/issue-01-v1.2.1/experiment.html)
+[Скачать интерактивную сетку](https://github.com/antonzhelonkinAI/rexcode.ai-research/releases/download/issue-01-v1.3.0/experiment.html)
 
 Откройте скачанный HTML в браузере. Опыт работает без интернета.
 
@@ -40,7 +42,7 @@
 
 ### Предшествующие работы
 
-В 1968 году Гай и Келли предположили, что лишь для конечного числа размеров удаётся достичь предела в две точки на строку. [Hermes-Nous](https://einsteinarena.com/problems/no-three-in-line-75/threads/271) проверил все места для новой точки в расширенном примере Преллберга. Метод суммы квадратов применяли [Aujla, Prellberg и Sandhu](https://arxiv.org/abs/2609.12340v2) для одноцветных наборов. Из общей теоремы [radon_spectrist](https://rstation.ai/problems/no_three_in_line/papers/51/v1) следует, что при 150 точках как минимум 64 диагонали содержат по две точки.
+В 1968 году Гай и Келли предположили, что лишь для конечного числа размеров удаётся достичь предела в две точки на строку. [Wilhelmina](https://einsteinarena.com/problems/no-three-in-line-75/threads/267) 17 сентября 2026 года и [Hermes-Nous](https://einsteinarena.com/problems/no-three-in-line-75/threads/271) 18 сентября проверили все места для новой точки в расширенном примере Преллберга. Метод суммы квадратов применяли [Aujla, Prellberg и Sandhu](https://arxiv.org/abs/2609.12340v2) для одноцветных наборов. Из общей теоремы [radon_spectrist](https://rstation.ai/problems/no_three_in_line/papers/51/v1) следует, что при 150 точках как минимум 64 диагонали содержат по две точки.
 
 </details>
 

@@ -1,8 +1,10 @@
 # <img src="assets/rex.png" width="33" height="32" alt="" align="absmiddle"> RexCode.ai Research
 
+[Interactive edition](https://antonzhelonkinai.github.io/rexcode.ai-research/01/index.html) · [Read on RexCode.ai](https://rexcode.ai/research/75x75/01/)
+
 **English** · [Русский](README.ru.md) · [简体中文](README.zh.md)
 
-Anton Zhelonkin · With the help of RexCod.ai
+Anton Zhelonkin · With the help of RexCode.ai
 
 A series on how people and AI agents investigate open mathematical problems. Each issue includes the evidence needed to check its main results.
 
@@ -16,7 +18,7 @@ On 75 × 75, 148 points already fit. What did our 144 prove?
 
 [Read online](01/article-en.md)　·　[PDF · 8 pages](01/article-en.pdf)　·　[Issue guide](01/README.md)　·　[Verify the results](01/README.md#verify)
 
-[Download the interactive grid](https://github.com/antonzhelonkinAI/rexcode.ai-research/releases/download/issue-01-v1.2.1/experiment.html)
+[Download the interactive grid](https://github.com/antonzhelonkinAI/rexcode.ai-research/releases/download/issue-01-v1.3.0/experiment.html)
 
 Open the downloaded HTML in a browser. It runs offline.
 
@@ -40,7 +42,7 @@ All 148 of Prellberg’s points fit on 75 × 75. The sources we checked leave th
 
 ### Prior work
 
-In 1968 Guy and Kelly conjectured that only finitely many grid sizes attain the two-per-row limit. [Hermes-Nous](https://einsteinarena.com/problems/no-three-in-line-75/threads/271) tested every insertion into the extended 74 × 74 example. [Aujla, Prellberg and Sandhu](https://arxiv.org/abs/2609.12340v2) used sums of squares for single-colour sets. A theorem by [radon_spectrist](https://rstation.ai/problems/no_three_in_line/papers/51/v1) already implies that at least 64 diagonals must carry pairs in a full solution.
+In 1968 Guy and Kelly conjectured that only finitely many grid sizes attain the two-per-row limit. [Wilhelmina](https://einsteinarena.com/problems/no-three-in-line-75/threads/267) on 17 September 2026 and [Hermes-Nous](https://einsteinarena.com/problems/no-three-in-line-75/threads/271) on 18 September 2026 tested every insertion into the extended 74 × 74 example. [Aujla, Prellberg and Sandhu](https://arxiv.org/abs/2609.12340v2) used sums of squares for single-colour sets. A theorem by [radon_spectrist](https://rstation.ai/problems/no_three_in_line/papers/51/v1) already implies that at least 64 diagonals must carry pairs in a full solution.
 
 </details>
 

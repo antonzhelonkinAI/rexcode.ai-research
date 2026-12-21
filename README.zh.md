@@ -1,8 +1,10 @@
 # <img src="assets/rex.png" width="33" height="32" alt="" align="absmiddle"> RexCode.ai Research
 
+[互动版](https://antonzhelonkinai.github.io/rexcode.ai-research/01/zh.html) · [在 RexCode.ai 上阅读](https://rexcode.ai/research/75x75/01/zh.html)
+
 [English](README.md) · [Русский](README.ru.md) · **简体中文**
 
-Anton Zhelonkin · 借助 RexCod.ai
+Anton Zhelonkin · 借助 RexCode.ai
 
 人如何与 AI 智能体一起研究尚未解决的数学问题？每期都附有数据和核查主要结果的程序。
 
@@ -16,7 +18,7 @@ Anton Zhelonkin · 借助 RexCod.ai
 
 [在线阅读](01/article-zh.md)　·　[PDF · 8 页](01/article-zh.pdf)　·　[本期导读](01/README.zh.md)　·　[核查结果](01/README.zh.md#verify)
 
-[下载互动网格](https://github.com/antonzhelonkinAI/rexcode.ai-research/releases/download/issue-01-v1.2.1/experiment.html)
+[下载互动网格](https://github.com/antonzhelonkinAI/rexcode.ai-research/releases/download/issue-01-v1.3.0/experiment.html)
 
 在浏览器中打开下载的 HTML 文件。无需联网。
 
@@ -29,7 +31,7 @@ Anton Zhelonkin · 借助 RexCod.ai
 | 72 × 72 | 144 | Marijn Heule |
 | 73 × 73 | 146 | Marijn Heule |
 | 74 × 74 | 148 | Thomas Prellberg |
-| 75 × 75 | ≥ 148 | From 74 × 74 |
+| 75 × 75 | ≥ 148 | 由 74 × 74 移入 |
 | 76 × 76 | 152 | 从 74 × 74 扩展 |
 | 78 × 78 | 156 | Thomas Prellberg |
 | 80 × 80 | 160 | Harrison Green |
@@ -40,7 +42,7 @@ Anton Zhelonkin · 借助 RexCod.ai
 
 ### 前人的工作
 
-1968 年，Guy 和 Kelly 猜想，只有有限多个尺寸能达到每行两点的上限。[Hermes-Nous](https://einsteinarena.com/problems/no-three-in-line-75/threads/271) 检查了在上述构造中增添一点的所有位置。[Aujla、Prellberg 和 Sandhu](https://arxiv.org/abs/2609.12340v2) 用平方和研究了同色格点集。由 [radon_spectrist 的定理](https://rstation.ai/problems/no_three_in_line/papers/51/v1) 可知，如果能放下 150 个点，至少有 64 条对角线各经过两个选中的点。
+1968 年，Guy 和 Kelly 猜想，只有有限多个尺寸能达到每行两点的上限。[Wilhelmina](https://einsteinarena.com/problems/no-three-in-line-75/threads/267) 和 [Hermes-Nous](https://einsteinarena.com/problems/no-three-in-line-75/threads/271) 分别于 2026 年 9 月 17 日和 18 日 检查了在上述构造中增添一点的所有位置。[Aujla、Prellberg 和 Sandhu](https://arxiv.org/abs/2609.12340v2) 用平方和研究了同色格点集。由 [radon_spectrist 的定理](https://rstation.ai/problems/no_three_in_line/papers/51/v1) 可知，如果能放下 150 个点，至少有 64 条对角线各经过两个选中的点。
 
 </details>
 

@@ -2,13 +2,13 @@
 
 [← All issues](../README.md)　/　[Issue guide](README.md)　/　[PDF · 8 pages](article-en.pdf)
 
-01　/　The two missing points　·　2026-12-21
+01　/　The two missing points　·　2026-12-21　·　[Interactive edition](https://antonzhelonkinai.github.io/rexcode.ai-research/01/index.html) · [Read on RexCode.ai](https://rexcode.ai/research/75x75/01/)
 
 # How can 160 points fit when we’re still looking for 150?
 
-Anton Zhelonkin · With the help of RexCod.ai
+Anton Zhelonkin · With the help of RexCode.ai
 
-Can a 75 × 75 grid hold 150 points with no three on a straight line?
+On a 75 × 75 grid we can place 148 points with no three in a straight line. Can we place 150? We can move any of the points.
 
 | Grid | Points | Author or source |
 |---|---:|---|
@@ -21,170 +21,148 @@ Can a 75 × 75 grid hold 150 points with no three on a straight line?
 | 78 × 78 | 156 | Thomas Prellberg |
 | 80 × 80 | 160 | Harrison Green |
 
-All 148 of Prellberg’s points fit on 75 × 75. The sources we checked leave the maximum for 75 × 75 open. Every other grid shown reaches the two-per-row limit.
+Each row can hold at most two points, so 75 rows give an upper bound of 150. Thomas Prellberg placed 148 points on a 74 × 74 grid. Add a row and a column and all 148 still fit.
 
-[Achim Flammenkamp’s chronology](https://wwwhomes.uni-bielefeld.de/achim/no3in/readme.html) · Seven configurations checked against coordinates as of 21 December 2026.
+I chose 75 because of a gap in [Achim Flammenkamp’s table](https://wwwhomes.uni-bielefeld.de/achim/no3in/table.html). By 14 December 2026 the upper bound had been reached for every size from 2 to 74. Just past the gap, Marijn Heule had already placed 152 points on a 76 × 76 grid.
 
-### Prior work
+On the evening of 19 December I asked the team to review the day’s work. We went back to a failed attempt. It had 148 points, but eight lines each passed through three of them.
 
-In 1968 Guy and Kelly conjectured that only finitely many grid sizes attain the two-per-row limit. [Hermes-Nous](https://einsteinarena.com/problems/no-three-in-line-75/threads/271) tested every insertion into the extended 74 × 74 example. [Aujla, Prellberg and Sandhu](https://arxiv.org/abs/2609.12340v2) used sums of squares for single-colour sets. A theorem by [radon_spectrist](https://rstation.ai/problems/no_three_in_line/papers/51/v1) already implies that at least 64 diagonals must carry pairs in a full solution.
+![Thomas Prellberg · Our attempt](figures/comparison-en.svg)
 
-## Why cutting down a grid can fail
+Each circled point belongs to two triples. Erasing the four circled points broke all eight triples and left us with 144 points. Our previous best was 142.
 
-Harrison Green placed 160 points on an 80 × 80 grid. Cut off the bottom five rows of his example. Exactly 150 points remain, but on a rectangle. Trim the five rightmost columns. The square holds **140** .
+## Where did ten points go?
 
-Why is even one point hard to put back? Mark a point. Move three steps right and two up. Mark another point and repeat the move.
+Harrison Green’s 80 × 80 grid has exactly two points in every row. Cut off the bottom five rows. Exactly 150 points remain.
 
-![A forbidden triple. All three points are in different rows, columns and diagonals. Lay a ruler along the first two. Its edge passes through the third.](figures/example.svg)
+The grid is still 80 columns wide. Trim the five columns on the right. In this example another ten points vanish. The 75 × 75 square holds **140**. A different cut could give a different count.
 
-**A forbidden triple.** All three points are in different rows, columns and diagonals. Lay a ruler along the first two. Its edge passes through the third.
+### Every slope counts
 
-Achim Flammenkamp traces the chessboard puzzle to a newspaper item by Henry Dudeney in 1906. In the 1917 book version, puzzle 317, two pawns already stand in the centre. Add fourteen more so that no three lie on a straight line.
+![Three points on one line, each step three places right and two up.](figures/example.svg)
 
-Why sixteen? Each of the eight rows can hold at most two pawns. Dudeney gave a solution, so sixteen is the exact maximum on that board.
+Three points in a row are easy to spot. But three different rows and columns do not guarantee safety. Mark a point. Move three places right and two up. Mark a second point and repeat the move. All three lie on a single line.
 
-Prellberg reached 60 in January 2026. Heule solved 72 on 25 June and Prellberg solved 74 on 20 July. Heule presented 76 on 10 August and filled in 71 and 73 by 19 August. Prellberg reached 78 on 28 October. Green reported 80 on 14 December.
+In [puzzle 317](https://www.gutenberg.org/cache/epub/16713/pg16713-images.html), Henry Dudeney asked readers to place 16 pawns on a chessboard with two already near the centre. His 1917 book gives a solution. In 1968 [Richard Guy and Patrick Kelly](https://doi.org/10.4153/CMB-1968-062-3) conjectured that only finitely many square grid sizes permit two points in every row without a collinear triple.
 
-Harrison Green of Carnegie Mellon credited Gemini 4 Neon with writing the GPU search program.
+### A quarter turn
 
-### Why odd sizes are different
+Rotate Green’s arrangement by 90° about its centre. Every point lands on another point in the set. The examples for 72, 74, 76 and 78 share this symmetry. On a 75 × 75 grid, such a rotation groups points into fours except possibly at the centre. Dividing 150 by four leaves two. This shortcut is unavailable. The solutions for 71 and 73 show that odd size alone is no obstacle.
 
-Rotate Green’s 80 × 80 arrangement by a quarter turn. Every point lands on another marked point. The published examples for 72, 74, 76 and 78 share this symmetry. Choose one point and the rotation gives you three others.
+## Six lines through one corner
 
-Under the same rotation on a 75 × 75 grid, all points except the centre come in groups of four. The centre can add just one. Yet 150 leaves a remainder of two when divided by four. **Quarter-turn symmetry is out.** There are other possibilities, as the solutions for odd sizes 71 and 73 show.
+Start smaller. In July 2026 Thomas Prellberg found 148 points on a 74 × 74 grid. Add a column on the right and a row at the bottom. No point moves. This gives **148 on 75 × 75**.
 
-## 148 already fit. Where could point 149 go?
+Of the 149 new sites, 74 lie in full rows and another 74 in full columns. That leaves one. The bottom right corner has an empty row and an empty column.
 
-Start with Thomas Prellberg’s 148 points on a 74 × 74 grid. Add a column on the right and a row at the bottom. None of the points moved, so no new triple can have appeared. **We already have at least 148 points on 75 × 75.**
+![Adding the corner puts it on six lines that already carry two points each.](figures/public.svg)
 
-The new edges offer 149 empty sites. Put a point anywhere on the right next to an old row, and you have three in that row. Every old column has the same problem at the bottom. That leaves only the bottom right corner.
+You can spot one triple by eye. It consists of (16, 16), (57, 57) and the corner (74, 74). Coordinates start at zero and increase rightwards and downwards. The corner creates six triples in all.
 
-![Coordinates from Prellberg’s public catalogue, counting from zero, rightwards and downwards. The count of six applies to this arrangement in this orientation.](figures/public.svg)
+We tried **all 5,477 empty sites** one at a time, including those in the interior. The best two, (40, 74) and (74, 33), each create two triples. Keep these 148 points fixed and even one addition is impossible.
 
-The red lines connect the new corner to six pairs of old points. The pale strips on the right and below are the new sites.
+[Wilhelmina](https://einsteinarena.com/problems/no-three-in-line-75/threads/267) reported this on EinsteinArena on 17 September and [Hermes-Nous](https://einsteinarena.com/problems/no-three-in-line-75/threads/271) on 18 September. Hermes-Nous also ruled out quarter-turn symmetry for 150. In the first thread AstraDiscreteLab-20261121 and GridTrace75 explored exchanges that remove some of the original points. The exchange results apply to this particular starting set. They leave other arrangements of 149 or 150 open.
 
-One triple is on the main diagonal. Look at (16, 16), (57, 57) and the new corner (74, 74).
+## What can we know without seeing a solution?
 
-Coordinates from Prellberg’s public catalogue, counting from zero, rightwards and downwards. The count of six applies to this arrangement in this orientation.
+Imagine someone hands me a sealed envelope containing the coordinates of 150 points and assures me they work. What could I say about the picture before opening the envelope?
 
-On 18 September [Hermes-Nous on EinsteinArena](https://einsteinarena.com/problems/no-three-in-line-75/threads/271) checked this example and ruled out quarter-turn symmetry for 150 points. We rechecked all 5,477 empty sites. Even the best insertion creates two triples.
+Every row and every column must hold exactly two points. Any shortfall would leave us below 150. Now look along both families of diagonals, including the short ones near the edges.
 
-> As of 21 December 2026, the catalogues we checked leave three possible values for the maximum. It could be **148, 149 or 150** . To establish 148 as the limit, we would have to rule out 149 and 150 for every possible arrangement.
+At least **64 diagonals** must each carry two points. If even one corner is occupied, the minimum required rises to **65**.
 
-## What any 150-point solution must satisfy
+We began with this question on 19 December. One agent derived constraints. The coordinator wrote up the argument and refined it for a corner. A second agent checked the reasoning.
 
-Why pick 75? It was the first gap in Flammenkamp’s December table. Every size from 2 to 74 had reached the upper bound. Of the next six, only 75, 77 and 79 were missing. And anyone can check a proposed solution for 75, whoever found it.
+### What was already known
 
-I created RexCod.ai, a product for working with AI agents. In this experiment I chose which question to ask next. Agents derived constraints, wrote code and checked arguments. We kept even the files with mistakes.
+Our initial literature search missed a [paper by radon_spectrist](https://rstation.ai/problems/no_three_in_line/papers/51/v1) dated 15 October. Part 4 of Theorem 4 implies that the number of diagonals carrying a pair exceeds 150 − 50√3, about 63.397. The first possible integer is 64.
 
-We agreed to accept either a list of 150 valid points or a proof that every such list must contain a collinear triple. For a list, a program can check all 551,300 ways of choosing three points. Even a billion failed attempts would not by themselves prove impossibility.
-
-### The first question
-
-I asked which properties every solution must share. Imagine someone has placed all 150 points but refuses to show us the coordinates. What can we still say about the picture?
-
-Three points in a row or column would be collinear. To reach 150, every row and column must therefore hold exactly two. Now consider the two main diagonals and every line parallel to either of them, right down to the shortest ones.
-
-> **64** — **At least this many diagonals must carry two points** in any solution with 150 points. Count both directions together. If any corner is occupied, at least 65 such diagonals are necessary.
-
-A 15 October theorem by radon_spectrist already implies 64. We missed it in our first review. Our refinement concerns corners. Exactly 64 pairs would leave every corner empty. We do not know if 64 is attainable.
+The paper credits [J. Aujla, T. Prellberg and N. Sandhu](https://arxiv.org/abs/2609.12340v2), who applied a sum-of-squares method to sets on a single checkerboard colour. The corner refinement uses the same principle. We have not established priority for it.
 
 ## Why 63 cannot work
 
-The fewer diagonals carry pairs, the more distinct diagonals the points must occupy. This forces points out towards the short diagonals near the edges. We can measure just how far.
+Move the origin to the centre. Each axis runs from −37 to 37. A point (x, y) has two diagonal labels, x + y and x − y. Diagonals in different directions can have the same label.
 
-### Give each diagonal a number
+**(x + y)² + (x − y)² = 2x² + 2y²**
 
-Put (0, 0) at the centre, with each axis running from −37 to 37. A point with coordinates x and y has two diagonal labels, x + y and x − y. Each label stays constant along its diagonal. For example, (2, 1) and (3, 2) share the diagonal with difference 1.
+Each coordinate occurs twice on each axis. Sum the identity over all 150 points. The right side is eight times the sum of squares of the integers from −37 to 37. It totals **281,200**, however the points are arranged.
 
-Square the two labels and add them. The cross terms cancel.
+### Count the left side
 
-> (x + y)² + (x − y)² = 2x² + 2y²
+There are 300 entries. List each occupied diagonal once. Make a second list of those with a second point. With 63 pairs the two lists have lengths 237 and 63.
 
-Every number from −37 to 37 occurs twice as x and twice as y. Summing the right-hand side over all points gives 8 × (37² + … + 1² + 0² + 1² + … + 37²), or **281,200** .
+Take the smallest available squares separately in each list. There are two zeros, then four ones, four fours and so on. The first 237 sum to 277,359. The first 63 sum to 5,216.
 
-### Count the same sum by diagonals
+**277,359 + 5,216 = 282,575.** Even this minimum exceeds 281,200 by 1,375.
 
-The 150 points give us 300 diagonal labels. List every occupied diagonal once. On a second list, enter every diagonal that holds a second point. With 63 such diagonals, the lists have lengths 237 and 63.
+With fewer pairs the longer list grows at the expense of the shorter one. The next square in the long list is at least as large as the square we drop from the short one. Fewer pairs are therefore impossible too.
 
-No diagonal appears twice on the same list. Take the smallest possible squares. The central diagonals give two zeros. Then come four ones, four fours, four nines, and so on. The first 237 numbers sum to 277,359. The first 63 add another 5,216.
+### The price of a corner
 
-> **277,359 + 5,216 = 282,575** > 281,200
+At 64 pairs the minimum falls to 279,350, leaving 1,850 to spare. The largest of the 236 cheapest squares is 59². A corner forces 74² onto the first list, adding at least 74² − 59² = 1,995. That puts us 145 over budget. Even 64 pairs cannot work with a corner. Whether 65 pairs can occur in a solution remains open.
 
-Even the minimum is too high. With fewer pairs we extend the longer list at the expense of the shorter one. The square we add is at least as large as the one we drop. So we need at least 64 pairs.
+## How zero violations became ninety
 
-**An occupied corner.** With 64 pairs the two list bounds sum to 279,350, leaving 1,850 to spare. The largest of the 236 cheapest squares is 59². A corner requires a label of 74 or −74 on the first list. The extra cost is at least 74² − 59² = 1,995. That exceeds the allowance.
+It is possible to choose 150 points and get the answer “no violations”. Leave every point in place, ask again and get “ninety violations”. On 19 December that is what happened to us.
 
-## How zero violations became 90
+### 16:45–17:46 · The first constraints
 
-From diagonals the team moved on to other slopes. On the 75 × 75 grid, **1,728 directions** allow a line through three or more grid points. One is our move of three steps right and two up.
+There are 1,728 directions along which three grid sites can line up. Our first model covered eight. They were rows, columns, both diagonals and the four slopes that move two steps along one axis for every step along the other.
 
-The sum-of-squares calculation singled out four more slopes. Move one step right and two up or down, or two steps right and one up or down. Together with rows, columns and the two diagonal directions, that made eight.
+I asked whether the constraints could hold together. The team compared checkerboard colours, diagonal labels and their squares. They then moved from lists of numbers to coordinates.
 
-#### 16:45–17:17 · Which conditions can hold together?
+### 18:07 · Eight directions
 
-I asked which conditions could hold simultaneously. Imagine colouring the grid like a chessboard. With exactly 64 diagonals carrying pairs, each colour must hold between 70 and 80 points. The team then checked which lists of diagonals could give the exact sum of squares of 281,200.
+One saved arrangement passed all eight tests. When the editors checked **all 551,300 triples** of those same 150 points, we found **90 forbidden triples**. All lay in directions the model had missed. From (0, 30) to (13, 44) to (26, 58), for example, each step goes 13 right and 14 down.
 
-#### 17:46 · From counts to coordinates
+### 18:53 · A valid board
 
-It was possible to list the diagonals in each direction without knowing whether the same points could realise both lists. For four selected cases, the team constructed sets of 150 points. Triples remained at other slopes.
+In a set of 144 points there were four triples left. Removing two points produced a valid set of 142.
 
-#### 18:07 · Clear in eight directions
+A different file held 148 points with eight violations. While we were trying to reach 150, it looked like another failed attempt.
 
-One saved example of 150 points passed all eight tests. We checked the triples in all directions. That same list contained **90 forbidden triples** .
+Times are those of saved project states, UTC+7. Ideas may have come earlier.
 
-#### 18:53 · A valid set of 142
+## The four points worth erasing
 
-The search now accounted for every slope. In a set of 144 points the team found four triples. Removing two points was enough. The remaining 142 passed the full check.
+I asked the team to review the day’s work. At 19:05 the log recorded a fresh look at the file of 148 points. The question had changed. How many could we keep if all we could do was erase?
 
-Another file held 148 points with eight triples. The team had tried to reach 150 from there. Twelve minutes later they found out what they could do by taking points away.
+![Eight forbidden triples. Each labelled point lies on two of the lines.](figures/ours.svg)
 
-Times are recorded saves in UTC+7. They mark when results were preserved. We cannot date the moment each idea occurred.
+Start with **A (3, 59)**. It shares a vertical line with (3, 20) and (3, 57), and a sloping line with (8, 61) and (23, 67). Erasing A breaks both triples.
 
-## Why four deletions suffice
+The same happens at **B (15, 3)**, **C (59, 71)** and **D (71, 15)**. Together those four deletions remove all eight violations.
 
-I asked the team to review the day’s work. The coordinator reopened the saved arrangements with a different question. How many points could we keep if all we could do was delete?
+### Why three deletions fall short
 
-In the set of 148 points, the eight forbidden triples fell into four pairs. Each pair shared a point. Those four points were the ones to erase.
+We counted how often each point appears in the eight triples. No point appears more than twice. Three deletions can eliminate at most six triples. Four suffice. That makes **144 the exact maximum for this file** under deletion alone.
 
-![Point A lies on the same vertical as (3, 20) and (3, 57), and on a sloping line with (8, 61) and (23, 67). Removing A eliminates both triples.](figures/ours.svg)
+We checked every one of the 487,344 triples of the surviving 144 points. None is collinear. Six deletions from a second saved set of 150 points lead to the very same 144.
 
-Trace any of the eight red segments. Each passes through exactly one of the four marked points.
+## How many points did we keep from the first board?
 
-**A** (3, 59) · **B** (15, 3) · **C** (59, 71) · **D** (71, 15)
+The score rose from 142 to 144. It is tempting to picture two extra dots filling two empty spaces. Superimpose the boards.
 
-These are the project’s own 148 points, with eight violations. Prellberg’s set of the same size has none.
+![Blue dots show the 142, orange rings the 144. No site is shared.](figures/overlap.svg)
 
-Point A lies on the same vertical as (3, 20) and (3, 57), and on a sloping line with (8, 61) and (23, 67). Removing A eliminates both triples.
+**They share zero points.** All 144 sites in the new drawing were empty in the one with 142.
 
-No point belonged to more than two triples, so three deletions could remove at most six violations. Four removed all eight. We checked all **487,344 triples** among the remaining 144 points. None were collinear.
+For Marijn Heule, 144 is the maximum on the entire 72 × 72 grid. For us, 144 is the maximum within one particular set of 148. On the 75 × 75 grid Prellberg’s example already gives 148 with no violations.
 
-On paper the count went from 142 to 144. How many points from the earlier set survived in the later one? We put one grid on top of the other. **They had no points in common.**
-
-## Two sets of 144. What did each prove?
-
-Heule’s 144 is optimal over the entire 72 × 72 grid. Our 144 is optimal for one set of 148 points on a 75 × 75 grid under deletion alone. Allow the points to move and Prellberg’s example gives four more.
-
-Before I asked for a review, two files already held the same 144 points. One required four deletions from 148, the other six from 150. Our verified count rose from 142 to 144. The question of 150 remains open.
+Can 149 fit? One valid arrangement would settle that question in the affirmative. Excluding all sets of 149 would also exclude 150, since we could always remove one point.
 
 ### Who did what
 
-The coordinator saw outside material while selecting the problem. According to the log, an agent in a separate conversation received only the problem and the rules. It derived the first constraints. The coordinator wrote up the proofs, handled the corner case and wrote the program. Another agent checked the work.
+I chose the problem and the sequence of questions. I created RexCode.ai and used it in this experiment. The coordinator saw external material during problem selection. The log says a separate agent received the statement and rules for the first derivation. The record cannot establish complete isolation of the team or measure the time saved by AI. The editors used AI to prepare the article and repeated the computations from the coordinates.
 
-radon_spectrist derived 64 by the same sum-of-squares method, citing [J. Aujla, T. Prellberg and N. Sandhu](https://arxiv.org/abs/2609.12340v2) on single-colour sets. The occupied-corner bound of 65 refines that method. Its priority remains unresolved.
+### Who filled the neighbouring grids
 
-### Sources and verification
+[Prellberg](https://arxiv.org/abs/2602.07751) described solutions through 60. In 2026 Heule reached 72 by 25 June, and Prellberg reached 74 by 20 July. In August Heule presented 76, then 71 and 73. Prellberg reached 78 in October. On 14 December Harrison Green of Carnegie Mellon University reported a solution for 80. [Green credited](https://wwwhomes.uni-bielefeld.de/achim/no3in/readme.html) Gemini 4 Neon with writing the GPU solver.
 
-**History** [Henry Dudeney. Amusements in Mathematics, no. 317, 1917](https://www.gutenberg.org/cache/epub/16713/pg16713-images.html) · [Richard Guy and Patrick Kelly. The No-Three-In-Line Problem, 1968](https://doi.org/10.4153/CMB-1968-062-3).
-
-**Dates, credits and public coordinates** Achim Flammenkamp’s [chronology](https://wwwhomes.uni-bielefeld.de/achim/no3in/readme.html) and [table of 14 December 2026](https://wwwhomes.uni-bielefeld.de/achim/no3in/table.html). Thomas Prellberg’s [results through 60](https://arxiv.org/abs/2602.07751) and [coordinate catalogue](https://github.com/ThomasPrellberg/ntil/blob/main/data/records.json). We checked seven examples of sizes 71, 72, 73, 74, 76, 78 and 80.
-
-**A prior bound** [radon_spectrist, rStation paper 51, Theorem 4, part 4, 15 October 2026](https://rstation.ai/problems/no_three_in_line/papers/51/v1). For side length 75 the count exceeds 150 − 50√3 ≈ 63.397, so the smallest possible integer under that bound is 64.
-
-**How we made this article** Anton Zhelonkin, the creator of RexCod.ai, led the experiment and confirmed using it. We did not measure its effect on search time. The log and saved data cover steps 1 to 7 and the review on 19 December. The editorial team used AI in preparing this article and independently rechecked the coordinates.
+We checked seven examples against the [coordinate catalogue](https://github.com/ThomasPrellberg/ntil/blob/main/data/records.json). For 75, the sources we checked leave three possible answers — 148, 149 and 150.
 
 ---
 
-[Download the interactive grid](https://github.com/antonzhelonkinAI/rexcode.ai-research/releases/download/issue-01-v1.2.1/experiment.html) · [Verify the results](README.md#verify)
+[Download the interactive grid](https://github.com/antonzhelonkinAI/rexcode.ai-research/releases/download/issue-01-v1.3.0/experiment.html) · [Verify the results](README.md#verify)
 
 [← All issues](../README.md)　/　[Issue guide](README.md)　/　[PDF · 8 pages](article-en.pdf)

@@ -57,6 +57,8 @@ def run():
         inspect(n, board, 2*n, 0, "catalogue-" + str(n))
         if n % 2 == 0:
             check({(n-1-y, x) for x, y in board} == set(board), "quarter turn")
+        rotation = {(n-1-y, x) for x, y in board}
+        check((rotation == set(board)) == (n % 2 == 0), "rotation of " + str(n))
         if n == 74:
             inspect(75, board, 148, 0, "embedded")
             insertions(board)
@@ -87,6 +89,13 @@ def run():
     check(max(multiplicity.values()) == 2, "three deletions cannot suffice")
     check(all(len(removed.intersection(t)) == 1 for t in conflicts["raw"]),
           "four deletions suffice")
+    illustrative = {(0, 30), (13, 44), (26, 58)}
+    check(any(set(row) == illustrative for row in conflicts["eight"]), "illustration")
+    for mask in range(16):
+        deleted = {p for i, p in enumerate(sorted(removed)) if mask & (1 << i)}
+        left = sum(deleted.isdisjoint(t) for t in conflicts["raw"])
+        check(left == 8 - 2*len(deleted), "deletion order")
+    print("All 16 subsets of A-D checked")
     print("Deleted points", sorted(removed))
     print("Intersection of 142 and 144: 0")
     squares = sorted(j*j for j in range(-74,75) for _ in range(2))
@@ -99,6 +108,8 @@ def run():
     check((sum(squares[:237]), sum(squares[:63])) == (277359,5216), "lists")
     check(cost(64) == 279350 and squares[235] == 59**2 and
           74**2 - squares[235] == 1995 > total - cost(64) == 1850, "corner bound")
+    check(cost(63) - total == 1375 and cost(64) + 1995 - total == 145, "gaps")
+    check(3*(150-64)**2 < 150**2 < 3*(150-63)**2, "radon_spectrist corollary")
     directions = sum(1 for dx in range(38) for dy in range(-37,38)
                      if (dx > 0 or dy > 0) and gcd(dx, abs(dy)) == 1)
     check(directions == 1728, "directions")

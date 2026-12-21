@@ -14,6 +14,7 @@ clean142              142 points   467180 tested    0 collinear
 raw                   148 points   529396 tested    8 collinear
 relaxed               150 points   551300 tested   12 collinear
 clean144              144 points   487344 tested    0 collinear
+All 16 subsets of A-D checked
 Deleted points [(3, 59), (15, 3), (59, 71), (71, 15)]
 Intersection of 142 and 144: 0
 Projection total 281200 | 63 pairs 282575 | 64 pairs 279350 | corner adds >= 1995
