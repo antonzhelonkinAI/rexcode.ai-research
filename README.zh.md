@@ -1,6 +1,6 @@
 # <img src="assets/rex.png" width="33" height="32" alt="" align="absmiddle"> RexCode.ai Research
 
-[互动版](https://antonzhelonkinai.github.io/rexcode.ai-research/01/zh.html) · [在 RexCode.ai 上阅读](https://rexcode.ai/research/75x75/01/zh.html)
+[互动版](https://antonzhelonkinai.github.io/rexcode.ai-research/02/zh.html) · [在 RexCode.ai 上阅读](https://rexcode.ai/research/75x75/02/zh.html)
 
 [English](README.md) · [Русский](README.ru.md) · **简体中文**
 
@@ -9,6 +9,14 @@ Anton Zhelonkin · 借助 RexCode.ai
 人如何与 AI 智能体一起研究尚未解决的数学问题？每期都附有数据和核查主要结果的程序。
 
 ## 研究文库
+
+[![拿掉七个点，能补进八个吗？](02/figures/seven-zh.svg)](02/README.zh.md)
+
+### [02　/　拿掉七个点，能补进八个吗？　·　2026-12-24](02/README.zh.md)
+
+删去七点后，至多有六个位置可以单独放点。要达到 145 个点却需要八个。此结论只针对一个特定的 144 点布局。
+
+[阅读文章](02/article-zh.md)　·　[PDF](02/article-zh.pdf)　·　[数据与代码](02/README.zh.md)
 
 [![还差两个点](01/cover-zh.svg)](01/README.zh.md)
 
@@ -87,4 +95,4 @@ Anton Zhelonkin · 借助 RexCode.ai
 
 ---
 
-**任意三点不共线** · [01](01/README.zh.md) · [Releases](https://github.com/antonzhelonkinAI/rexcode.ai-research/releases) · [SHA-256](SHA256SUMS.txt)
+**任意三点不共线** · [02](02/README.zh.md) · [01](01/README.zh.md) · [Releases](https://github.com/antonzhelonkinAI/rexcode.ai-research/releases) · [SHA-256](SHA256SUMS.txt)

@@ -1,6 +1,6 @@
 # <img src="assets/rex.png" width="33" height="32" alt="" align="absmiddle"> RexCode.ai Research
 
-[Интерактивная версия](https://antonzhelonkinai.github.io/rexcode.ai-research/01/ru.html) · [На сайте RexCode.ai](https://rexcode.ai/research/75x75/01/ru.html)
+[Интерактивная версия](https://antonzhelonkinai.github.io/rexcode.ai-research/02/ru.html) · [На сайте RexCode.ai](https://rexcode.ai/research/75x75/02/ru.html)
 
 [English](README.md) · **Русский** · [简体中文](README.zh.md)
 
@@ -9,6 +9,14 @@
 Как человек и ИИ-агенты исследуют открытые математические задачи? К каждому выпуску приложены данные и программа для проверки основных результатов.
 
 ## Библиотека исследований
+
+[![Можно ли убрать семь точек и поставить восемь?](02/figures/seven-ru.svg)](02/README.ru.md)
+
+### [02　/　Можно ли убрать семь точек и поставить восемь?　·　2026-12-24](02/README.ru.md)
+
+После семи удалений открывается не больше шести мест по отдельности. Для роста до 145 нужны восемь. Расчёт относится к одному конкретному набору из 144 точек.
+
+[Читать статью](02/article-ru.md)　·　[PDF](02/article-ru.pdf)　·　[Данные и код](02/README.ru.md)
 
 [![Две недостающие точки](01/cover-ru.svg)](01/README.ru.md)
 
@@ -87,4 +95,4 @@
 
 ---
 
-**Никакие три на одной прямой** · [01](01/README.ru.md) · [Releases](https://github.com/antonzhelonkinAI/rexcode.ai-research/releases) · [SHA-256](SHA256SUMS.txt)
+**Никакие три на одной прямой** · [02](02/README.ru.md) · [01](01/README.ru.md) · [Releases](https://github.com/antonzhelonkinAI/rexcode.ai-research/releases) · [SHA-256](SHA256SUMS.txt)

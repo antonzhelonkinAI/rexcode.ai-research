@@ -1,6 +1,6 @@
 # <img src="assets/rex.png" width="33" height="32" alt="" align="absmiddle"> RexCode.ai Research
 
-[Interactive edition](https://antonzhelonkinai.github.io/rexcode.ai-research/01/index.html) · [Read on RexCode.ai](https://rexcode.ai/research/75x75/01/)
+[Interactive edition](https://antonzhelonkinai.github.io/rexcode.ai-research/02/index.html) · [Read on RexCode.ai](https://rexcode.ai/research/75x75/02/)
 
 **English** · [Русский](README.ru.md) · [简体中文](README.zh.md)
 
@@ -9,6 +9,14 @@ Anton Zhelonkin · With the help of RexCode.ai
 A series on how people and AI agents investigate open mathematical problems. Each issue includes the evidence needed to check its main results.
 
 ## Research library
+
+[![Can seven points make room for eight?](02/figures/seven-en.svg)](02/README.md)
+
+### [02　/　Can seven points make room for eight?　·　2026-12-24](02/README.md)
+
+After seven deletions, at most six sites can take a point individually. To reach 145 we would need eight. The count is for one particular set of 144.
+
+[Read the article](02/article-en.md)　·　[PDF](02/article-en.pdf)　·　[Data and code](02/README.md)
 
 [![The two missing points](01/cover-en.svg)](01/README.md)
 
@@ -87,4 +95,4 @@ Among all 5,477 empty sites, only the last two attain the minimum of two triples
 
 ---
 
-**No three in line** · [01](01/README.md) · [Releases](https://github.com/antonzhelonkinAI/rexcode.ai-research/releases) · [SHA-256](SHA256SUMS.txt)
+**No three in line** · [02](02/README.md) · [01](01/README.md) · [Releases](https://github.com/antonzhelonkinAI/rexcode.ai-research/releases) · [SHA-256](SHA256SUMS.txt)

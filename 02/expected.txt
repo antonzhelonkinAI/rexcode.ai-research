@@ -1,0 +1,13 @@
+75 x 75 | 144 distinct | 487344 triples | 0 collinear
+72 x 72 | 144 verified
+74 x 74 | 148 verified
+76 x 76 | 152 verified
+78 x 78 | 156 verified
+80 x 80 | 160 verified
+5481 outside | minimum 2 pairs | 20 cells | 80 ways
+k      0 1 2 3 4 5 6 7
+max    0 0 1 2 2 3 4 6
+44 seven-deletion sets enable six cells individually
+Different board of size >=144: at most 136 retained
+Target 145: at least 8 removed and 9 added. Necessity only.
+Prellberg 148 on 75 x 75: 0 0 1 1 2 2 3 4
