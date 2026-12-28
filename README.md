@@ -1,6 +1,6 @@
 # <img src="assets/rex.png" width="33" height="32" alt="" align="absmiddle"> RexCode.ai Research
 
-[Interactive edition](https://antonzhelonkinai.github.io/rexcode.ai-research/02/index.html) · [Read on RexCode.ai](https://rexcode.ai/research/75x75/02/)
+[Interactive edition](https://antonzhelonkinai.github.io/rexcode.ai-research/03/index.html) · [Read on RexCode.ai](https://rexcode.ai/research/75x75/03/)
 
 **English** · [Русский](README.ru.md) · [简体中文](README.zh.md)
 
@@ -9,6 +9,14 @@ Anton Zhelonkin · With the help of RexCode.ai
 A series on how people and AI agents investigate open mathematical problems. Each issue includes the evidence needed to check its main results.
 
 ## Research library
+
+[![Samridh’s solution, 37 groups of four and one diagonal pair.](03/preview-en.png)](03/README.md)
+
+### [03　/　75 × 75. Why could we describe the answer but never find it?　·　2026-12-28](03/README.md)
+
+Samridh placed 150 points on a 75 × 75 grid with no three in a line. We could describe that solution with 37 signed numbers. Why couldn’t we find it? Our 144 and Samridh’s 150 share at most 12 positions over the eight symmetries of the square. Other solutions may be closer.
+
+[Read the article](03/article-en.md)　·　[PDF](03/article-en.pdf)　·　[Data and code](03/README.md)　·　[Explore the grid](https://antonzhelonkinai.github.io/rexcode.ai-research/03/index.html#experiment)
 
 [![Can seven points make room for eight?](02/figures/seven-en.svg)](02/README.md)
 
@@ -39,14 +47,14 @@ Open the downloaded HTML in a browser. It runs offline.
 | 72 × 72 | 144 | Marijn Heule |
 | 73 × 73 | 146 | Marijn Heule |
 | 74 × 74 | 148 | Thomas Prellberg |
-| 75 × 75 | ≥ 148 | From 74 × 74 |
+| 75 × 75 | **150** | Samridh · 2026-12-24 |
 | 76 × 76 | 152 | Marijn Heule |
 | 78 × 78 | 156 | Thomas Prellberg |
 | 80 × 80 | 160 | Harrison Green |
 
-All 148 of Prellberg’s points fit on 75 × 75. The sources we checked leave the maximum for 75 × 75 open. Every other grid shown reaches the two-per-row limit.
+The first 148-point example here came from Thomas Prellberg’s 74 × 74 board. Samridh reached the upper bound of two points per row on 24 December 2026.
 
-[Achim Flammenkamp’s chronology](https://wwwhomes.uni-bielefeld.de/achim/no3in/readme.html) · Seven configurations checked against coordinates as of 21 December 2026.
+[Achim Flammenkamp’s chronology](https://wwwhomes.uni-bielefeld.de/achim/no3in/readme.html) · Seven earlier examples were checked on 21 December. The verification of the eighth, for side 75, is in Issue 03.
 
 ### Prior work
 
@@ -95,4 +103,4 @@ Among all 5,477 empty sites, only the last two attain the minimum of two triples
 
 ---
 
-**No three in line** · [02](02/README.md) · [01](01/README.md) · [Releases](https://github.com/antonzhelonkinAI/rexcode.ai-research/releases) · [SHA-256](SHA256SUMS.txt)
+**No three in line** · [03](03/README.md) · [02](02/README.md) · [01](01/README.md) · [Releases](https://github.com/antonzhelonkinAI/rexcode.ai-research/releases) · [SHA-256](SHA256SUMS.txt)

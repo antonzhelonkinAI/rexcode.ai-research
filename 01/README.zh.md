@@ -4,6 +4,8 @@
 
 [← 全部期次](../README.zh.md)
 
+> **2026-12-28** · 2026 年 12 月 24 日，Samridh 找到了首个解。我们核验了全部 551,300 个三点组。75 × 75 点阵的最大值为 150。本文保留了当时的研究过程。 [Flammenkamp](https://wwwhomes.uni-bielefeld.de/achim/no3in/readme.html#06) · [第 03 期](../03/article-zh.md)
+
 # 01　/　还差两个点　·　2026-12-21
 
 Anton Zhelonkin · 借助 RexCode.ai

@@ -1,6 +1,6 @@
 # <img src="assets/rex.png" width="33" height="32" alt="" align="absmiddle"> RexCode.ai Research
 
-[互动版](https://antonzhelonkinai.github.io/rexcode.ai-research/02/zh.html) · [在 RexCode.ai 上阅读](https://rexcode.ai/research/75x75/02/zh.html)
+[互动版](https://antonzhelonkinai.github.io/rexcode.ai-research/03/zh.html) · [在 RexCode.ai 上阅读](https://rexcode.ai/research/75x75/03/zh.html)
 
 [English](README.md) · [Русский](README.ru.md) · **简体中文**
 
@@ -9,6 +9,14 @@ Anton Zhelonkin · 借助 RexCode.ai
 人如何与 AI 智能体一起研究尚未解决的数学问题？每期都附有数据和核查主要结果的程序。
 
 ## 研究文库
+
+[![Samridh 的解由 37 组四点和一对对角线上的点组成。](03/preview-zh.png)](03/README.zh.md)
+
+### [03　/　75 × 75。我们能写出答案，为什么没能找到它？　·　2026-12-28](03/README.zh.md)
+
+Samridh 在 75 × 75 的点阵上放下了 150 个点，任意三点都不共线。我们能用 37 个带符号的数表示这个解，为什么却没找到它？ 在正方形的八种对称变换下，我们的 144 个点与 Samridh 的 150 个点最多重合 12 个。其他解可能更接近。
+
+[阅读文章](03/article-zh.md)　·　[PDF](03/article-zh.pdf)　·　[数据与代码](03/README.zh.md)　·　[重建答案](https://antonzhelonkinai.github.io/rexcode.ai-research/03/zh.html#experiment)
 
 [![拿掉七个点，能补进八个吗？](02/figures/seven-zh.svg)](02/README.zh.md)
 
@@ -39,14 +47,14 @@ Anton Zhelonkin · 借助 RexCode.ai
 | 72 × 72 | 144 | Marijn Heule |
 | 73 × 73 | 146 | Marijn Heule |
 | 74 × 74 | 148 | Thomas Prellberg |
-| 75 × 75 | ≥ 148 | 由 74 × 74 移入 |
+| 75 × 75 | **150** | Samridh · 2026-12-24 |
 | 76 × 76 | 152 | 从 74 × 74 扩展 |
 | 78 × 78 | 156 | Thomas Prellberg |
 | 80 × 80 | 160 | Harrison Green |
 
-把 Prellberg 的构造放入 75 × 75 的网格，原来的 148 个点仍然有效。根据我们查阅的资料，最大值尚未确定。表中其他尺寸均已达到每行两个点的上限。
+148 个点的例子来自 Thomas Prellberg 在 74 × 74 点阵上的布局。2026 年 12 月 24 日，Samridh 在 75 × 75 上达到了每行两点的上限。
 
-[Achim Flammenkamp 的大事记](https://wwwhomes.uni-bielefeld.de/achim/no3in/readme.html) · 截至 2026 年 12 月 21 日，我们已逐一核查七组已发表的坐标。
+[Achim Flammenkamp 的大事记](https://wwwhomes.uni-bielefeld.de/achim/no3in/readme.html) · 此前的七个布局已于 12 月 21 日核验。第八个布局对应边长 75，核验见第 03 期。
 
 ### 前人的工作
 
@@ -95,4 +103,4 @@ Anton Zhelonkin · 借助 RexCode.ai
 
 ---
 
-**任意三点不共线** · [02](02/README.zh.md) · [01](01/README.zh.md) · [Releases](https://github.com/antonzhelonkinAI/rexcode.ai-research/releases) · [SHA-256](SHA256SUMS.txt)
+**任意三点不共线** · [03](03/README.zh.md) · [02](02/README.zh.md) · [01](01/README.zh.md) · [Releases](https://github.com/antonzhelonkinAI/rexcode.ai-research/releases) · [SHA-256](SHA256SUMS.txt)

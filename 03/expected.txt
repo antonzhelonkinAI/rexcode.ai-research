@@ -1,0 +1,12 @@
+No violations in the 144-point seed or the published optimum of 150.
+Reconstruction and overlap: [0, 12, 12, 0, 12, 0, 0, 12]
+A (20, 26)
+B (24, 24)
+first minimum deletions 4 distinct minimum sets 1
+M2 minimum deletions 6 distinct minimum sets 81
+Checked 551300 triples in the published solution.
+176 distinct controls. Diagonal pair moved in 140 cases.
+Both filters rejected the return in 16 cases according to the recorded flags.
+Both rejected: 16 of 36 with the pair fixed, 0 of 140 with the pair moved.
+Illustrated replacement (36,14) back to (14,36): 8 triples to 0.
+OK. The filter code, search logs and step 43 enumeration are not replayed.

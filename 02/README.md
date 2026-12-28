@@ -4,6 +4,8 @@
 
 Issue 02　/　Checked 24 Dec 2026　/　v1.0.0
 
+> **2026-12-28** · Samridh found the first solution on 24 December 2026. We checked all 551,300 triples. The maximum on the 75 × 75 grid is 150. This article records what we knew during our search. [Flammenkamp](https://wwwhomes.uni-bielefeld.de/achim/no3in/readme.html#06) · [Issue 03](../03/article-en.md)
+
 # Can seven points make room for eight?
 
 Anton Zhelonkin · With the help of RexCode.ai

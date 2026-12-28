@@ -1,0 +1,28 @@
+{
+  "grid": 75,
+  "axes": "x right, y down, 0 to 74",
+  "first_solution": {
+    "author": "Samridh",
+    "date": "2026-12-24",
+    "credit": "https://wwwhomes.uni-bielefeld.de/achim/no3in/readme.html#06",
+    "file": "https://wwwhomes.uni-bielefeld.de/~achim/no3in/download/configurations/n75_rct4.few",
+    "file_sha256": "0498df462015f7a16266fa059b4a43eee524a693e58aeb1f4fe26d81cb9a037b",
+    "symmetry": "https://wwwhomes.uni-bielefeld.de/achim/no3in/symmetry_remarks.html"
+  },
+  "RexCode": {
+    "author": "Anton Zhelonkin",
+    "issue": "03",
+    "version": "1.0.0",
+    "seed": "Issue 01, the 144 retained points",
+    "recovered": "Signed sequence reconstructed after disclosure, not a discovery trace.",
+    "controls": [
+      "removed group offset",
+      "inserted group offset",
+      "pair distance",
+      "triple count",
+      "narrow pass (reported)",
+      "wide pass (reported)"
+    ],
+    "scope": "The last two columns are observations reported by the research team, not recomputed rankings. No claim of a full search replay or an independent certificate for step 43."
+  }
+}

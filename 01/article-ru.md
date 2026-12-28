@@ -4,6 +4,8 @@
 
 01　/　Две недостающие точки　·　2026-12-21　·　[Интерактивная версия](https://antonzhelonkinai.github.io/rexcode.ai-research/01/ru.html) · [На сайте RexCode.ai](https://rexcode.ai/research/75x75/01/ru.html)
 
+> **2026-12-28** · 24 декабря 2026 года Samridh нашёл первое решение. Мы проверили все 551 300 троек. Точный максимум на сетке 75 × 75 равен 150. В статье сохранена история нашего поиска. [Flammenkamp](https://wwwhomes.uni-bielefeld.de/achim/no3in/readme.html#06) · [Выпуск 03](../03/article-ru.md)
+
 # Почему 160 точек уже расставили, а 150 всё ещё ищут
 
 Антон Желонкин · С помощью RexCode.ai

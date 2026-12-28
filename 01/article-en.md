@@ -4,6 +4,8 @@
 
 01　/　The two missing points　·　2026-12-21　·　[Interactive edition](https://antonzhelonkinai.github.io/rexcode.ai-research/01/index.html) · [Read on RexCode.ai](https://rexcode.ai/research/75x75/01/)
 
+> **2026-12-28** · Samridh found the first solution on 24 December 2026. We checked all 551,300 triples. The maximum on the 75 × 75 grid is 150. This article records what we knew during our search. [Flammenkamp](https://wwwhomes.uni-bielefeld.de/achim/no3in/readme.html#06) · [Issue 03](../03/article-en.md)
+
 # How can 160 points fit when we’re still looking for 150?
 
 Anton Zhelonkin · With the help of RexCode.ai
