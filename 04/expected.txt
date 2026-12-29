@@ -1,0 +1,6 @@
+75 150 551300 triples checked, none collinear
+79 158 644956 triples checked, none collinear
+Insertion (75,75): [((5, 5), (69, 69)), ((24, 3), (41, 27)), ((24, 7), (60, 55)), ((27, 29), (51, 52)), ((33, 30), (47, 45))]
+Maximum common positions of these two examples: 8
+Round 18: 168 queries, required 27 to 34 matched at most 3 missing at least 26
+Run border.rs separately for the lower bound of 11.

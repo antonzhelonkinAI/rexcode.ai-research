@@ -1,6 +1,6 @@
 # <img src="assets/rex.png" width="33" height="32" alt="" align="absmiddle"> RexCode.ai Research
 
-[Интерактивная версия](https://antonzhelonkinai.github.io/rexcode.ai-research/03/ru.html) · [На сайте RexCode.ai](https://rexcode.ai/research/75x75/03/ru.html)
+[Интерактивная версия](https://antonzhelonkinai.github.io/rexcode.ai-research/04/ru.html) · [На сайте RexCode.ai](https://rexcode.ai/research/79x79/04/ru.html)
 
 [English](README.md) · **Русский** · [简体中文](README.zh.md)
 
@@ -9,6 +9,14 @@
 Как человек и ИИ-агенты исследуют открытые математические задачи? К каждому выпуску приложены данные и программа для проверки основных результатов.
 
 ## Библиотека исследований
+
+[![Белые точки поставил Samridh. Пять пар мешают добавить точку в ромбе (75, 75).](04/preview-ru.png)](04/README.ru.md)
+
+### [04　/　От 150 точек к 158. Почему придётся убрать как минимум одиннадцать?　·　2026-12-29](04/README.ru.md)
+
+Сетка 75 × 75 целиком помещается в сетку 79 × 79. За её границами появляются 616 свободных мест. Можно ли оставить на месте все 150 точек и добавить всего восемь? Придётся убрать не менее 11 старых точек и поставить не менее 19 новых.
+
+[Читать статью](04/article-ru.md)　·　[PDF](04/article-ru.pdf)　·　[Данные и код](04/README.ru.md)　·　[Проверить на сетке](https://antonzhelonkinai.github.io/rexcode.ai-research/04/ru.html#experiment)
 
 [![Решение Samridh из 37 четвёрок и диагональной пары.](03/preview-ru.png)](03/README.ru.md)
 
@@ -103,4 +111,4 @@ Samridh расставил 150 точек на сетке 75 × 75 без еди
 
 ---
 
-**Никакие три на одной прямой** · [03](03/README.ru.md) · [02](02/README.ru.md) · [01](01/README.ru.md) · [Releases](https://github.com/antonzhelonkinAI/rexcode.ai-research/releases) · [SHA-256](SHA256SUMS.txt)
+**Никакие три на одной прямой** · [04](04/README.ru.md) · [03](03/README.ru.md) · [02](02/README.ru.md) · [01](01/README.ru.md) · [Releases](https://github.com/antonzhelonkinAI/rexcode.ai-research/releases) · [SHA-256](SHA256SUMS.txt)

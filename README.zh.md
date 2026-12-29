@@ -1,6 +1,6 @@
 # <img src="assets/rex.png" width="33" height="32" alt="" align="absmiddle"> RexCode.ai Research
 
-[互动版](https://antonzhelonkinai.github.io/rexcode.ai-research/03/zh.html) · [在 RexCode.ai 上阅读](https://rexcode.ai/research/75x75/03/zh.html)
+[互动版](https://antonzhelonkinai.github.io/rexcode.ai-research/04/zh.html) · [在 RexCode.ai 上阅读](https://rexcode.ai/research/79x79/04/zh.html)
 
 [English](README.md) · [Русский](README.ru.md) · **简体中文**
 
@@ -9,6 +9,14 @@ Anton Zhelonkin · 借助 RexCode.ai
 人如何与 AI 智能体一起研究尚未解决的数学问题？每期都附有数据和核查主要结果的程序。
 
 ## 研究文库
+
+[![白点是 Samridh 的布局。五对旧点挡住了菱形标出的位置 (75, 75)。](04/preview-zh.png)](04/README.zh.md)
+
+### [04　/　从 150 个点到 158 个点，为什么至少要移走 11 个？　·　2026-12-29](04/README.zh.md)
+
+把 75 × 75 的点阵放进 79 × 79 的点阵，外面就多了 616 个位置。能否保留原来的 150 个点，只添 8 个点？ 至少要移走 11 个旧点，再放入至少 19 个新点。
+
+[阅读全文](04/article-zh.md)　·　[PDF](04/article-zh.pdf)　·　[数据和代码](04/README.zh.md)　·　[动手试一试](https://antonzhelonkinai.github.io/rexcode.ai-research/04/zh.html#experiment)
 
 [![Samridh 的解由 37 组四点和一对对角线上的点组成。](03/preview-zh.png)](03/README.zh.md)
 
@@ -103,4 +111,4 @@ Samridh 在 75 × 75 的点阵上放下了 150 个点，任意三点都不共线
 
 ---
 
-**任意三点不共线** · [03](03/README.zh.md) · [02](02/README.zh.md) · [01](01/README.zh.md) · [Releases](https://github.com/antonzhelonkinAI/rexcode.ai-research/releases) · [SHA-256](SHA256SUMS.txt)
+**任意三点不共线** · [04](04/README.zh.md) · [03](03/README.zh.md) · [02](02/README.zh.md) · [01](01/README.zh.md) · [Releases](https://github.com/antonzhelonkinAI/rexcode.ai-research/releases) · [SHA-256](SHA256SUMS.txt)

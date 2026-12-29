@@ -1,6 +1,6 @@
 # <img src="assets/rex.png" width="33" height="32" alt="" align="absmiddle"> RexCode.ai Research
 
-[Interactive edition](https://antonzhelonkinai.github.io/rexcode.ai-research/03/index.html) · [Read on RexCode.ai](https://rexcode.ai/research/75x75/03/)
+[Interactive edition](https://antonzhelonkinai.github.io/rexcode.ai-research/04/index.html) · [Read on RexCode.ai](https://rexcode.ai/research/79x79/04/)
 
 **English** · [Русский](README.ru.md) · [简体中文](README.zh.md)
 
@@ -9,6 +9,14 @@ Anton Zhelonkin · With the help of RexCode.ai
 A series on how people and AI agents investigate open mathematical problems. Each issue includes the evidence needed to check its main results.
 
 ## Research library
+
+[![The white points are Samridh’s. The diamond at (75, 75) is blocked by five pairs.](04/preview-en.png)](04/README.md)
+
+### [04　/　From 150 points to 158. Why must at least eleven go?　·　2026-12-29](04/README.md)
+
+A solution on a 75 × 75 grid fits inside a 79 × 79 grid. There are 616 new positions around it. Can we keep the 150 points we already have and add just eight more? At least 11 old positions must change. At least 19 new points are needed.
+
+[Read the article](04/article-en.md)　·　[PDF](04/article-en.pdf)　·　[Data and code](04/README.md)　·　[Try it](https://antonzhelonkinai.github.io/rexcode.ai-research/04/index.html#experiment)
 
 [![Samridh’s solution, 37 groups of four and one diagonal pair.](03/preview-en.png)](03/README.md)
 
@@ -103,4 +111,4 @@ Among all 5,477 empty sites, only the last two attain the minimum of two triples
 
 ---
 
-**No three in line** · [03](03/README.md) · [02](02/README.md) · [01](01/README.md) · [Releases](https://github.com/antonzhelonkinAI/rexcode.ai-research/releases) · [SHA-256](SHA256SUMS.txt)
+**No three in line** · [04](04/README.md) · [03](03/README.md) · [02](02/README.md) · [01](01/README.md) · [Releases](https://github.com/antonzhelonkinAI/rexcode.ai-research/releases) · [SHA-256](SHA256SUMS.txt)
